@@ -1,0 +1,12 @@
+{
+  "routes": [
+    {
+      "route": "/",
+      "redirect": "https://www.dropbox.com/scl/fi/t28vxhree2niqekx00rgb/Nomi-Memon-CV-2026.docx?rlkey=alhkhiqzxp1jilagw1xkk7tnx&st=bees9dyi&dl=0",
+      "statusCode": 302
+    }
+  ],
+  "navigationFallback": {
+    "rewrite": "/index.html"
+  }
+}
